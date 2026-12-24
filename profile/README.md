@@ -8,7 +8,7 @@ The AI that explains each fix runs in a protected environment and must prove it 
 
 We are starting with dependencies. The goal is security that defends you on its own, within what you authorize.
 
-Secle Verify is in private beta, and free during the beta.
+**[Try Secle Verify: sign in with GitHub](https://app.secle.dev/)**. Private beta, free during the beta. Every account is approved by hand before it can connect a repository.
 
 [Website](https://secle.dev) · [Documentation](https://docs.secle.dev) · [Trust center](https://trust.secle.dev) · [Report a security issue](https://secle.dev/security/)
 
@@ -22,6 +22,6 @@ La IA que explica cada arreglo trabaja en un entorno protegido y tiene que demos
 
 Empezamos por las dependencias. El destino es una seguridad que te defiende por sí sola, dentro de lo que tú autorizas.
 
-Secle Verify está en beta privada, y es gratis durante la beta.
+**[Prueba Secle Verify: ingresa con GitHub](https://app.secle.dev/)**. Beta privada, gratis durante la beta. Cada cuenta se aprueba a mano antes de poder conectar un repositorio.
 
 [Página](https://secle.dev/es/) · [Documentación](https://docs.secle.dev) · [Centro de confianza](https://trust.secle.dev) · [Reportar un problema de seguridad](https://secle.dev/security/)
