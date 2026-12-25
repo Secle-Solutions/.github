@@ -2,11 +2,9 @@
 
 **Don't trust us. Verify for yourself.**
 
-Secle Verify finds and fixes the vulnerable dependencies in your code, with sealed AI. It is a GitHub App for Python and JavaScript projects: it checks every version before suggesting it, opens the pull request, and you approve the change.
+Secle builds security that ends in a fix. Our first product, Secle Verify, checks the open source packages your project brings in: known vulnerabilities, malicious packages, licenses to review, and unmaintained libraries. For vulnerable packages, it opens a pull request with a fixed version, and when it can't, it tells you what is blocking it. We are starting with GitHub, Python and JavaScript, with more platforms and languages planned.
 
-The AI that explains each fix runs in a protected environment and must prove it before it receives any data. If it can't, Secle sends it nothing. That is attestable AI.
-
-We are starting with dependencies. The goal is security that defends you on its own, within what you authorize.
+The goal is security that defends you on its own, within what you authorize.
 
 **[Try Secle Verify: sign in with GitHub](https://app.secle.dev/)**. Private beta, free during the beta. Every account is approved by hand before it can connect a repository.
 
@@ -16,11 +14,9 @@ We are starting with dependencies. The goal is security that defends you on its 
 
 **No confíes en nosotros. Compruébalo tú mismo.**
 
-Secle Verify encuentra y corrige las dependencias vulnerables de tu código, con IA sellada. Es una GitHub App para proyectos de Python y JavaScript: comprueba cada versión antes de proponerla, abre el Pull Request y tú apruebas el cambio.
+Secle crea seguridad que termina en un arreglo. Nuestro primer producto, Secle Verify, controla los paquetes de código abierto que trae tu proyecto: vulnerabilidades conocidas, paquetes maliciosos, licencias por revisar y librerías sin mantenimiento. Para los paquetes vulnerables, abre un pull request con una versión corregida y, cuando no puede, te dice qué lo frena. Empezamos con GitHub, Python y JavaScript, y vendrán más plataformas y lenguajes.
 
-La IA que explica cada arreglo trabaja en un entorno protegido y tiene que demostrarlo antes de recibir cualquier dato. Si no lo demuestra, Secle no le envía nada. Eso es IA atestable.
-
-Empezamos por las dependencias. El destino es una seguridad que te defiende por sí sola, dentro de lo que tú autorizas.
+El destino es una seguridad que te defiende por sí sola, dentro de lo que tú autorizas.
 
 **[Prueba Secle Verify: ingresa con GitHub](https://app.secle.dev/)**. Beta privada, gratis durante la beta. Cada cuenta se aprueba a mano antes de poder conectar un repositorio.
 
